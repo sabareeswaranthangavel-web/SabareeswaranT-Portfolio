@@ -3,100 +3,166 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sabareeswaran T - Portfolio</title>
+  <meta name="description" content="Portfolio of Sabareeswaran T — Mechanical Engineering student focused on quality engineering, digital manufacturing and industrial automation." />
+  <title>Sabareeswaran T — Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <h1>Sabareeswaran T</h1>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Sabareeswaran T</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <img src="./Images/photo.jpg" alt="Sabareeswaran T Photo" style="width: 160px; border-radius: 50%; box-shadow: 0 4px 18px rgba(30,60,114,0.15); margin-bottom: 18px;" />
-    <p>
-      I’m currently in my third year of Mechanical Engineering at KIT–Kalaignar Karunanidhi Institute of Technology. I’ve always been curious about how things work — both in the physical world and in digital systems. That’s why I’ve developed an interest in both core mechanical areas and IT.
-    </p>
-    <p>
-      I enjoy learning about quality control and believe that integrating digital tools into manufacturing can greatly reduce errors and improve overall product quality. My goal is to work in R&D within the quality domain, where I can help develop smarter, more efficient, and digitally connected processes.
-    </p>
-  </section>
+  <main id="main">
+    <!-- Hero -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Sabareeswaran T</h1>
+          <p class="hero-title">Mechanical Engineering Student | Quality Engineering &amp; Digital Manufacturing Enthusiast</p>
+          <p class="hero-desc">I combine mechanical engineering foundations with digital manufacturing and quality-focused tooling to build smarter, reliable systems. Currently exploring digital twin, condition monitoring and process quality improvements.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="./Images/resume.pdf" download>Download Resume</a>
+            <a class="btn ghost" href="#projects" id="view-projects">View Projects</a>
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <img src="./Images/photo.jpeg" alt="Sabareeswaran T" class="hero-img" loading="eager" />
+        </div>
+      </div>
+    </section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <h3>1. Digital Twin for Machine Monitoring</h3>
-    <p>
-      A machine monitoring system using digital twin technology to track temperature, RPM, and lubricant levels in real-time. Helps in virtual monitoring and reducing operational errors.
-    </p>
-    <img src="./Images/digitaltwin.jpg" alt="Digital Twin Setup" />
+    <!-- Skills -->
+    <section id="skills" class="container section" aria-label="Skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h4>Mechanical</h4>
+          <p>Quality Control, Machine Operation, Automation, Process Improvement</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🛠️</div>
+          <h4>Design Tools</h4>
+          <p>SolidWorks · Fusion 360 · AutoCAD · Ansys · Arduino </p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h4>Programming</h4>
+          <p>Python · HTML · CSS · Java · SQL · Bootstrap</p>
+        </div>
+       
+      </div>
+    </section>
 
-    <h3>2. Blog Website using HTML & CSS</h3>
-    <p>
-      A fully responsive blog site created using HTML and CSS, hosted on GitHub Pages.
-      <br />
-      <a href="https://sabareeswaranthangavel-web.github.io/blog_website/" target="_blank">Visit Blog Website</a>
-    </p>
-    <p style="margin-top:10px; font-size:1rem; color:#333;">Below is a screenshot of the HTML & CSS code used to build the blog website. This code demonstrates the structure and styling that make the blog fully responsive and visually appealing.</p>
-     <img src="./Images/uicode.png" alt="Blog UI Screenshot" />
-    <p style="margin-top:10px; font-size:1rem; color:#333;">And here is the final user interface of the blog website, showing how the code translates into a clean, modern design.</p>
-     <img src="./Images/webui.png" alt="Blog Code Screenshot" />
-  
+    <!-- Projects -->
+    <section id="projects" class="container section" aria-label="Projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="./Images/digitaltwin.jpeg" alt="Digital Twin" loading="lazy" />
+          <div class="project-body">
+            <h3>Digital Twin for Machine Monitoring</h3>
+            <p>Real-time monitoring of temperature, RPM and lubricant levels; enables virtual monitoring and predictive checks.</p>
+            <p class="meta">Tools: Python · Sensors · Digital Twin concepts</p>
+          </div>
+        </article>
 
-    <h3>3. Personal Portfolio Website (This Site)</h3>
-    <p>
-      This portfolio was designed and developed to showcase my journey, skills, and aspirations in both mechanical and digital domains.
-    </p>
-  </section>
+        <article class="project-card">
+          <img src="./Images/uicode.png" alt="Blog code screenshot" loading="lazy" />
+          <div class="project-body">
+            <h3>Blog Website</h3>
+            <p>Responsive blog built with HTML &amp; CSS, designed for clarity and readability.</p>
+            <p class="meta">Tools: HTML · CSS · GitHub Pages</p>
+          </div>
+        </article>
 
-  <section id="certifications">
-    <h2>Certifications & Internship Certificates</h2>
-    <ul>
-      <li><strong>Internship – FluidJet Technologies</strong> (Mechanical Domain, May–June 2025) – <a href="./Images/fluidjetCertificate.pdf" target="_blank" class="certificate-btn">View Certificate</a></li>
-      <li>SolidWorks Workshop – KIT-Kalaignar Karunanidhi Institute of Technology</li>
-      <li>Internship – Apindhra Exports (Machine Monitoring)</li>
-      <li>Internship – Venkateshwara Mobiles (Customer Handling & Minor Repairs)</li>
-      <li>Product Development Using AutoCAD – Coursera</li>
-      <li>Basics of Machine Learning – Great Learning</li>
-      <li>Python Foundation Certificate – Infosys Springboard</li>
-      <li>Fundamentals of Robotics & Industrial Automation – L&T EduTech</li>
-      <li>Thermodynamics – University of Colorado Boulder</li>
-    </ul>
-  </section>
+        <article class="project-card">
+          <img src="./Images/webui.png" alt="Blog UI screenshot" loading="lazy" />
+          <div class="project-body">
+            <h3>Blog UI</h3>
+            <p>Final user interface showcasing modern layout and responsive patterns.</p>
+            <p class="meta">Tools: HTML · CSS</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  <section id="skills">
-    <h2>Skills & Tools</h2>
-    <h3>Mechanical & Design Tools</h3>
-    <ul>
-      <li>SolidWorks</li>
-      <li>Fusion 360</li>
-      <li>AutoCAD</li>
-    </ul>
-    <h3>Programming & Digital Skills</h3>
-    <ul>
-      <li>Basic Python Programming</li>
-      <li>HTML & CSS (Web Development)</li>
-      <li>Basics of Machine Learning</li>
-    </ul>
-    <h3>Core Engineering Interests</h3>
-    <ul>
-      <li>Quality Control</li>
-      <li>Digital Manufacturing</li>
-      <li>Industrial Automation</li>
-    </ul>
-  </section>
+    <!-- Experience -->
+    <section id="experience" class="container section" aria-label="Experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">May–June 2025</div>
+          <div class="timeline-content">
+            <h4>Internship — FluidJet Technologies</h4>
+            <p>Mechanical internship focusing on product development and shop-floor process learning.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2024</div>
+          <div class="timeline-content">
+            <h4>Internship — Apindhra Exports</h4>
+            <p>Machine monitoring and basic process improvements.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">12 days</div>
+          <div class="timeline-content">
+            <h4>Skill Training — DMW CNC Solutions</h4>
+            <p>12-day skill training program in Industrial Automation and IIoT for CNC systems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:sabareeswaranthangavel@gmail.com">sabareeswaranthangavel@gmail.com</a></p>
-    <p>Phone: +91 63816 22414</p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/sabareeswaran-t-85a18a286" target="_blank">linkedin.com/in/sabareeswaran-t</a></p>
-  </section>
+    <!-- Certifications -->
+    <section id="certifications" class="container section" aria-label="Certifications">
+      <h2>Certifications</h2>
+      <div class="cert-grid">
+        <a class="cert-card" href="./Images/fluidjetCertificate.pdf" target="_blank" rel="noopener noreferrer">
+          <div class="cert-title">Internship — FluidJet Technologies</div>
+        </a>
+        <div class="cert-card">
+          <div class="cert-title">SolidWorks Workshop — KIT</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-title">Industrial Automation &amp; IIoT in CNC — DMW CNC Solutions (12-day)</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-title">Python Foundation — Infosys Springboard</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container section contact-section" aria-label="Contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Email:</strong> <a href="mailto:sabareeswaranthangavel@gmail.com">sabareeswaranthangavel@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sabareeswaran-t-85a18a286" target="_blank" rel="noopener noreferrer">linkedin.com/in/sabareeswaran-t</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/sabareeswaranthangavel-web" target="_blank" rel="noopener noreferrer">github.com/sabareeswaranthangavel-web</a></p>
+          <p><strong>Phone:</strong> +91 63816 22414</p>
+        </div>
+        <div class="contact-map-placeholder">
+          <img src="./Images/photo.jpeg" alt="Profile small" class="contact-profile" loading="lazy" />
+        </div>
+      </div>
+    </section>
+    <footer class="container" style="padding:18px 0;color:var(--muted);font-size:0.95rem">
+      <p>© <strong>Sabareeswaran T</strong> — Mechanical Engineering Student. Built with HTML, CSS &amp; minimal JS.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
